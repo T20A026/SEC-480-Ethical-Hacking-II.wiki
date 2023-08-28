@@ -1,1 +1,4 @@
-Welcome to the SEC-480-Ethical-Hacking-II wiki!
+# Welcome to my SEC-480-01 Ethical Hacking Tech Journal!
+
+This Wiki contains my tech journal entries for this class!
+Please select the week, or topic on the right to access the desired information
